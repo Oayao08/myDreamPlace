@@ -18,10 +18,27 @@ h2 {
   font-weight: 500;
 }
 
+.navegador,
+.hero,
+.alert,
+.seccion-viaje,
+.seccion-viaje2,
+.seccion-viaje3,
+.seccion-viaje4,
+.footer-contenido {
+  width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .navegador {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  height: 74px;
+  padding-bottom: 18px;
 }
+
 img {
   display: block;
   max-width: 100%;
