@@ -9,15 +9,29 @@ body {
   margin-right: 75px;
   margin-top: 20px;
   margin-bottom: 20px;
-  font-family: "Playfair Display", Arial, Helvetica, sans-serif;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
 }
+
+/*CAMBIAR FUENTE SF DISPLAY*/
 
 h2 {
   font-size: 26px;
   line-height: 32px;
   font-weight: 500;
 }
+.logo,
+.detalles {
+  width: 190px;
+}
 
+.logo img {
+  height: 22px;
+  width: auto;
+  margin-top: 18px;
+}
+.logo {
+  align-self: stretch;
+}
 .navegador,
 .hero,
 .alert,
