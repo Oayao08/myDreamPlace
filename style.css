@@ -12,16 +12,33 @@ body {
   font-family: "Playfair Display", Arial, Helvetica, sans-serif;
 }
 
+h2 {
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 500;
+}
+
 .navegador {
   display: flex;
   justify-content: space-between;
 }
-
-a,
-li {
+img {
+  display: block;
+  max-width: 100%;
+}
+ul {
   list-style: none;
+}
+a {
+  color: #2f80ed;
   text-decoration: none;
-  color: #000;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
 }
 
 .nav-lista {
