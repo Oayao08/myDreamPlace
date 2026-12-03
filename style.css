@@ -10,3 +10,39 @@ body {
   display: flex;
   justify-content: space-between;
 }
+
+a,
+li {
+  list-style: none;
+  text-decoration: none;
+  color: #000;
+}
+
+.nav-lista {
+  display: flex;
+  gap: 75px;
+  justify-content: center;
+  flex-direction: row;
+}
+
+#register {
+  color: rgba(47, 128, 237, 1);
+  background-color: #fff;
+  width: 100px;
+  height: 35px;
+  border: 2px rgba(47, 128, 237, 1) solid;
+  border-radius: 5px;
+}
+
+#sign-in {
+  color: #fff;
+  background-color: rgba(47, 128, 237, 1);
+  width: 100px;
+  height: 40px;
+  border: 2px #fff solid;
+  border-radius: 5px;
+}
+
+.detalles {
+  justify-content: space-between;
+}
