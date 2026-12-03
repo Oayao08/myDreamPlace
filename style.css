@@ -46,3 +46,41 @@ li {
 .detalles {
   justify-content: space-between;
 }
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-contenido {
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero-contenido h1 {
+  position: absolute;
+  top: 150px;
+  left: 450px;
+  color: #fff;
+}
+
+.hero-contenido p {
+  position: absolute;
+  top: 220px;
+  left: 400px;
+  color: #fff;
+  text-align: center;
+}
+
+.calendar {
+  justify-content: center;
+  display: flex;
+}
+
+.search-field {
+  width: 100px;
+  background-color: rgba(242, 242, 242, 1);
+  color: rgba(79, 79, 79, 1);
+}
