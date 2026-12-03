@@ -1,12 +1,12 @@
 body {
-  margin: 0;
-}
-
-#capçalera {
-  display: flex;
-  justify-content: center;
+  margin-left: 75px;
+  margin-right: 75px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: "Playfair Display", Arial, Helvetica, sans-serif;
 }
 
 .navegador {
-  
+  display: flex;
+  justify-content: space-between;
 }
