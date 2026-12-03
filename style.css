@@ -1,3 +1,9 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   margin-left: 75px;
   margin-right: 75px;
@@ -74,13 +80,11 @@ li {
   text-align: center;
 }
 
-.calendar {
+.busqueda {
   justify-content: center;
-  display: flex;
 }
 
 .search-field {
-  width: 100px;
+  width: auto;
   background-color: rgba(242, 242, 242, 1);
-  color: rgba(79, 79, 79, 1);
 }
