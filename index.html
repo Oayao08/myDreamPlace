@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>myDreamPlace Web</title>
-    <link rel="stylesheet" href="style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Sans+Narrow:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header id="capcalera">
@@ -24,8 +24,8 @@
           <li class="el-lista"><a href="contact.html">Contact</a></li>
         </ul>
         <div class="detalles">
-          <button id="register">Register</button>
-          <button id="sign-in">Sign In</button>
+          <button type="button" id="register">Register</button>
+          <button type="button" id="sign-in">Sign In</button>
         </div>
       </nav>
     </header>
@@ -35,42 +35,44 @@
           <img src="img/header.png" alt="Paradise" />
           <h1>Enjoy Your Dream Vacation</h1>
           <p>
-            Plan and book our perfect trip with expert advice, travel tips,
-            destination <br />
+            Plan and book our perfect trip with expert advice, travel tips, destination<br />
             information and inspiration from us
           </p>
-          <section class="calendar">
-            <div class="search">
-              <form class="search_form">
-                <label class="seach_field"></label>
-                <img class="icons" src="img/location.png" alt="location" />
-                <input type="text" placeholder="Where are you going?" />
-                <label class="seach_field"></label>
-                <img class="icons" src="img/calendar.png" alt="calendar-icon" />
-                <input type="text" placeholder="Check in date " />
-                <label class="seach_field"></label>
-                <img class="icons" src="img/calendar.png" alt="calendar-icon" />
-                <input type="text" placeholder="Check out date " />
-                <label class="seach_field"></label>
-                <img class="icons" src="img/persona.png" alt="user-icon" />
-                <input type="number" placeholder="Guests" />
-                <button class="search_btn" type="submit">Search</button>
-              </form>
-            </div>
-          </section>
         </div>
+        <form class="search_form">
+          <label class="search_field">
+            <img class="icons" src="img/location.png" alt="" />
+            <input type="text" name="destination" placeholder="Where are you going?" aria-label="Where are you going?" />
+          </label>
+          <label class="search_field">
+            <img class="icons" src="img/calendar.png" alt="" />
+            <input type="text" name="checkin" placeholder="Check in date" aria-label="Check in date" />
+          </label>
+          <label class="search_field">
+            <img class="icons" src="img/calendar.png" alt="" />
+            <input type="text" name="checkout" placeholder="Check out time" aria-label="Check out time" />
+          </label>
+          <label class="search_field">
+            <img class="icons" src="img/persona.png" alt="" />
+            <input type="number" name="guests" placeholder="Guests" aria-label="Guests" min="1" />
+          </label>
+          <button class="search_btn" type="submit">Search</button>
+        </form>
       </section>
       <aside class="alert">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3 2 21h20L12 3Zm0 6v6m0 2.5v.5" />
+        </svg>
         <p>
           Check the latest COVID-19 restrictions before you travel.
-          <a href="">Learn more</a>
+          <a href="#">Learn more</a>
         </p>
       </aside>
 
       <section class="seccion-viaje">
         <h2>Enjoy your dream vacation</h2>
         <p>
-          Plan and book our perfect trip with expert advice, travel tips ,
+          Plan and book our perfect trip with expert advice, travel tips,
           destination information and inspiration from us
         </p>
         <div class="paises">
@@ -100,21 +102,21 @@
         <h2>Get inspiration for your next trip</h2>
         <div class="inspiration">
           <article class="art1">
-            <h4>Sydney's 10 most fashionable 5 star hotels</h4>
+            <h3>Sydney's 10 most fashionable 5 star hotels</h3>
             <span
               >Browse the fastest growing tourism sector in the heart of
               Australia tourism capital...</span
             >
           </article>
           <article class="art2">
-            <h4>Top cities for Vegan Travellers</h4>
+            <h3>Top cities for Vegan Travellers</h3>
             <span
               >Top sites where you do not have to worry about being a vegan. Our
               tourist guide is here...</span
             >
           </article>
           <article class="art3">
-            <h4>World’s top destinations during and post covid timeline</h4>
+            <h3>World’s top destinations during and post covid timeline</h3>
             <span
               >Pandemic is still intact and will be here for a longer time.
               Here’s where your next destination...</span
@@ -123,7 +125,7 @@
         </div>
       </section>
       <section class="seccion-viaje3">
-        <h2>Popular trips</h2>
+        <h2>Popular hotels</h2>
         <div class="hotels">
           <article>
             <img src="img/hotel1.png" alt="Lakeside Motel Warefront" />
@@ -155,53 +157,66 @@
             <h2>
               Download the mobile application for bonus coupons and travel codes
             </h2>
-            <button class="button">Download mobile app</button>
+            <button type="button" class="button">Download mobile app</button>
           </div>
         </div>
       </section>
 
       <section class="fin">
         <h2>Explore the world with My Dream place</h2>
-        <p><a href="">Discover new places and experiences</a></p>
+        <p><a href="discover.html">Discover new places and experiences</a></p>
       </section>
     </main>
 
     <footer>
-      <img src="img/footer.png" alt="My Dream Place" />
-      <ul>
-        <h4>Company</h4>
-        <li>About</li>
-        <li>Jobs</li>
-        <li>Newsroom</li>
-        <li>Advertising</li>
-        <li>Contact us</li>
-      </ul>
-      <ul>
-        <h4>Explore</h4>
-        <li>Australia</li>
-        <li>New Zealand</li>
-        <li>United States America (USA)</li>
-        <li>Greece</li>
-        <li>Maldives</li>
-        <li>Singapore</li>
-        <li><a href="">See more</a></li>
-      </ul>
-
-      <ul>
-        <h4>Terms and polices</h4>
-        <li>Privacy Policy</li>
-        <li>Terms of use</li>
-        <li>Acessibility</li>
-        <li>Reward system policy</li>
-      </ul>
-      <ul>
-        <h4>Help</h4>
-        <li>Support</li>
-        <li>Cancel your bookings</li>
-        <li>Use Coupon</li>
-        <li>Refund Policies</li>
-        <li>International Travel Documents</li>
-      </ul>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <img src="img/footer.png" alt="my Dream Place" />
+          <p>Your next gets companion for travel</p>
+        </div>
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li>About</li>
+            <li>Jobs</li>
+            <li>Newsroom</li>
+            <li>Advertising</li>
+            <li>Contact us</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li>Australia</li>
+            <li>New Zealand</li>
+            <li>United States America (USA)</li>
+            <li>Greece</li>
+            <li>Maldives</li>
+            <li>Singapore</li>
+            <li><a href="#">See more</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Terms and Policies</h3>
+          <ul>
+            <li>Privacy Policy</li>
+            <li>Terms of use</li>
+            <li>Accessibility</li>
+            <li>Reward system policy</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Help</h3>
+          <ul>
+            <li>Support</li>
+            <li>Cancel your bookings</li>
+            <li>Use Coupon</li>
+            <li>Refund Policies</li>
+            <li>International Travel Documents</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; my Dream Place 2022</p>
     </footer>
   </body>
 </html>
